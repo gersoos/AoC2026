@@ -1,3 +1,8 @@
+# Notes
+
+## README.md
+https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+
 # KDXB-X
 
  * https://code.kx.com/kdb-x/get_started/kdb-x-install.html
