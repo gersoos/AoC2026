@@ -25,3 +25,17 @@ check:{[c;w] if[0=count w;:1];r:(count w)# raze (1+div[count w;c])# enlist c#w;$
 sum {min check[1] each variations x} each examples;
 
 sum {min check[1] each variations x} each read0 `$"input.txt";
+
+
+
+
+fun:{[c;str] 
+    str:{[x] if[x~"?";:""];if[not "?" =last x;:x];.z.s[-1_x] }str;
+    if[0=count str;:1];
+    list:flip c cut str,(c-count[str] mod c)#enlist["?"];
+    $[all {2>count except[distinct x;"?"]}each flip c cut str,(c-count[str] mod c)#enlist["?"];c;.z.s[c+1;str]]  };
+    
+sum fun[1;] each examples;
+sum fun[1;] each read0 `$"input.txt";
+
+fun[1;] raze read0 `$"input.txt";
