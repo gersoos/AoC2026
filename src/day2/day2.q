@@ -10,3 +10,13 @@ fun "vvvvvv" // 35
 
 fun first read0 `$"input.txt"
 
+
+inp:`cc xdesc 0!select cc:count i by a from  ([] a:enlist each first read0 `$"input.txt")
+
+perm:{{raze x{x,/:y except x}\:y}[;y]/[x-1;y]};
+ 
+max fun each perm[5; raze {x`a}inp]
+//25
+
+25 + sum 6*-1 + {x`cc}inp
+
